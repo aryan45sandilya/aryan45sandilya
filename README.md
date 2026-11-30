@@ -1,9 +1,14 @@
-# Aryan Sandilya
+<h1 align="center">Aryan Sandilya</h1>
 
 Third-year Computer Science Engineering student at SRM IST, focused on backend systems,
 full-stack applications and practical AI. Open to software engineering internships.
 
-[Portfolio](https://aryansandilya.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/aryan-sandilya-/) · [Email](mailto:aryan45sandilya@gmail.com) · [LeetCode](https://leetcode.com/u/Aryann_Sandilya/)
+<p align="center">
+  <a href="https://aryansandilya.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/aryan-sandilya-/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:aryan45sandilya@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
+  <a href="https://leetcode.com/u/Aryann_Sandilya/"><img src="https://img.shields.io/badge/LeetCode-1F2937?style=for-the-badge&amp;logo=leetcode&amp;logoColor=FFA116" alt="LeetCode" /></a>
+</p>
 
 ## Selected projects
 
